@@ -5,12 +5,11 @@ Module 1: GPU Media Worker. Personal answers to the homework questions, in progr
 - Question 1: An Easter Kids Gift Card (religious/spiritual, not Easter bunnies). Chosen to emphasize the Resurrection of Jesus to kids.
 - Question 2: Sana, on L40S preemptible
 - Question 3: Image
-- Question 4: Endpoint (planned, not run yet — scoping)
+- Question 4: Endpoint
 - Question 5: L40S (preemptible)
-- Question 6: TBD
+- Question 6: 3.97 s (median of 10, from runs/hw1-bella/metrics.json)
 - Question 7: TBD
-- Question 8: TBD
-- Question 9: TBD
+- ~~Question 8~~ and ~~Question 9~~ REMOVED upstream (commit 15f28ca): benchmark/API-comparison questions are gone. HW1 now has only Q1-Q7; Q7 = projected cost per asset at N = 1000.
 
 ## Run scoping (not part of the submission)
 
@@ -29,3 +28,5 @@ Module 1: GPU Media Worker. Personal answers to the homework questions, in progr
 - Spend guard (approved): stop the Endpoint the moment the 10 generations finish; if anything looks stuck, stop first, investigate second. Ten-second-per-second billing while RUNNING.
 - Sharing: will post to #course-ai-mediagen Slack only (not LinkedIn). Draft post text still needed for submission (post link required).
 - HW1 run EXECUTED 2026-11-27 (local): Sana Endpoint `aiendpoint-e00rgxaqh5bhxcewp5` on L40S preemptible (eu-north1), created ~13:04Z, deleted nothing — stopped after run. 10/10 images OK, median 3.97s/image, total 43.2s, settings 512x512 / 20 steps / seed 7. Outputs: runs/hw1-bella/bella-01..10-*.png + metrics.json + generate.py. Startup-to-ready ~3-4 min (weights ~9.7GB). Estimated cost well under $0.50 of the $3 cap. Endpoint state now: STOPPED; no jobs running. Token in gitignored code/.env.
+
+Upstream sync 2026-11-27: fork rebased onto latest main (course updated Nov 2026: hardened homework manifests, N=1000 question reworded, lessons renumbered/renamed). Note: 01b-consistency.md is now 01-consistency.md upstream. Benchmark questions removed — do NOT prepare an API benchmark for submission.
