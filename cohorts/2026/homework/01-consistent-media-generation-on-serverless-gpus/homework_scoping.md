@@ -8,7 +8,7 @@ Module 1: GPU Media Worker. Personal answers to the homework questions, in progr
 - Question 4: Endpoint
 - Question 5: L40S (preemptible)
 - Question 6: 3.97 s (median of 10, from runs/hw1-bella/metrics.json)
-- Question 7: TBD
+- Question 7: ~$0.0009 per asset at N=1000 (~$0.87 for 1000 assets, compute only). Method (lesson 05): F = startup+model-load measured from endpoint create (13:04:20Z) -> first /v1/models 200 (13:07:46Z) = 206 s, x $0.7492/h (L40S preemptible) = $0.043; marginal c = 3.97 s x $0.0002081/s = $0.00083. N=1000: F/1000 + c = $0.00087. Excludes disk (negligible), warm-up already in median. Endpoint reports no load split, so startup+load treated as one fixed cost.
 - ~~Question 8~~ and ~~Question 9~~ REMOVED upstream (commit 15f28ca): benchmark/API-comparison questions are gone. HW1 now has only Q1-Q7; Q7 = projected cost per asset at N = 1000.
 
 ## Run scoping (not part of the submission)
